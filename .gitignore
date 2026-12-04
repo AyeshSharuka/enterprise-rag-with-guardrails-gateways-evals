@@ -1,0 +1,67 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+genv/
+enterprise_env/
+tenvv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# IDEs
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+.logfire
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+*.tfvars
+*.tfvars.json
+
+# Local databases and vector stores
+*.db
+*.sqlite
+*.sqlite3
+index.faiss
+metadata.pkl
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Build and cache directories
+.cache/
+.pytest_cache/
+.mypy_cache/
